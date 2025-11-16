@@ -9,32 +9,51 @@
 <body>
 
     <nav class="navbar">
-        <h1 class="logo">JIRAYA HUB</h1>
-        <ul>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="downloads.html">Downloads</a></li>
-            <li><a class="active" href="redes.html">Redes</a></li>
-        </ul>
+        <div class="nav-container">
+            <h1 class="logo">JIRAYA HUB</h1>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="downloads.html">Downloads</a></li>
+                <li><a class="active" href="redes.html">Redes</a></li>
+            </ul>
+        </div>
     </nav>
 
     <header class="hero small">
-        <h2>Minhas Redes</h2>
-        <p>Conecte-se comigo em todas as plataformas</p>
+        <div class="hero-content">
+            <h2>🌐 Minhas Redes</h2>
+            <p>Conecte-se comigo em todas as plataformas</p>
+        </div>
     </header>
 
     <main>
-        <!-- CARD YOUTUBE -->
-        <div class="card social-card" onclick="window.open('https://www.youtube.com/@jiraya8092', '_blank')">
-            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" class="icon">
-            <h2>YouTube</h2>
-            <button class="btn-red">Ir para o Canal</button>
-        </div>
+        <div class="social-grid">
+            <!-- CARD YOUTUBE -->
+            <div class="social-card fade-in" onclick="window.open('https://www.youtube.com/@jiraya8092', '_blank')">
+                <div class="social-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
+                </div>
+                <h2>YouTube</h2>
+                <p>Acompanhe meus conteúdos e tutoriais</p>
+                <button class="btn-red pulse">🎬 Ir para o Canal</button>
+            </div>
 
-        <!-- CARD DISCORD -->
-        <div class="card social-card">
-            <img src="https://cdn-icons-png.flaticon.com/512/3670/3670157.png" class="icon">
-            <h2>Discord</h2>
-            <button class="btn-purple" onclick="copiarDiscord()">Copiar Nick & Abrir Discord</button>
+            <!-- CARD DISCORD -->
+            <div class="social-card fade-in">
+                <div class="social-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3670/3670157.png" alt="Discord">
+                </div>
+                <h2>Discord</h2>
+                <p>Entre em contato direto comigo</p>
+                <button class="btn-purple pulse" onclick="copiarDiscord()">
+                    💬 Copiar Nick & Abrir Discord
+                </button>
+            </div>
         </div>
     </main>
 
@@ -45,9 +64,23 @@
 <script>
 function copiarDiscord() {
     navigator.clipboard.writeText("@jiraya113");
+    
+    // Efeito visual de cópia
+    const btn = event.target;
+    const originalText = btn.innerHTML;
+    btn.innerHTML = "✅ Nick Copiado!";
+    btn.style.background = "#00ff88";
+    btn.style.boxShadow = "0 0 25px #00ff88";
+    
+    setTimeout(() => {
+        btn.innerHTML = originalText;
+        btn.style.background = "#8b00ff";
+        btn.style.boxShadow = "0 0 10px #8b00ff";
+    }, 2000);
+    
     window.open("https://discord.com/app", "_blank");
 }
 </script>
-
+<script src="script.js"></script>
 </body>
 </html>

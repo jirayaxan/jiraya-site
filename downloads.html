@@ -9,33 +9,90 @@
 <body>
 
     <nav class="navbar">
-        <h1 class="logo">JIRAYA HUB</h1>
-        <ul>
-            <li><a href="index.html">Início</a></li>
-            <li><a class="active" href="downloads.html">Downloads</a></li>
-            <li><a href="redes.html">Redes</a></li>
-        </ul>
+        <div class="nav-container">
+            <h1 class="logo">JIRAYA HUB</h1>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Início</a></li>
+                <li><a class="active" href="downloads.html">Downloads</a></li>
+                <li><a href="redes.html">Redes</a></li>
+            </ul>
+        </div>
     </nav>
 
     <header class="hero small">
-        <h2>Área de Downloads</h2>
-        <p>Ferramentas, scripts e arquivos úteis</p>
+        <div class="hero-content">
+            <h2>📥 Área de Downloads</h2>
+            <p>Ferramentas, scripts e arquivos úteis para você</p>
+        </div>
     </header>
 
     <main>
-        <section class="card download-card">
-            <h2>Downloads Disponíveis</h2>
-            <ul class="download-list">
-                <li><a href="#" download>📥 Em Desenvolvimento</a></li>
-                <li><a href="#" download>📥 Em Desenvolvimento</a></li>
-                <li><a href="#" download>📥 Em Desenvolvimento</a></li>
-                <li><a href="#" download>📥 Presets e Configurações</a></li>
-            </ul>
+        <section class="card fade-in">
+            <h2>🎮 Games</h2>
+            <p class="section-description">Ferramentas e utilitários para melhorar sua experiência em games</p>
+            
+            <div class="downloads-grid">
+                <div class="download-item">
+                    <div class="download-icon">🚀</div>
+                    <div class="download-info">
+                        <h3>Hydra Launcher</h3>
+                        <p>Launcher completo para games com múltiplas funcionalidades e otimizações</p>
+                        <a href="https://hydralauncher.gg/" target="_blank" class="download-btn">
+                            🌐 Acessar Site Oficial
+                        </a>
+                    </div>
+                </div>
+
+                <div class="download-item">
+                    <div class="download-icon">🛠️</div>
+                    <div class="download-info">
+                        <h3>Steam Tools</h3>
+                        <p>Ferramentas avançadas para otimização e gerenciamento da Steam</p>
+                        <a href="https://steamtools.net/" target="_blank" class="download-btn">
+                            🌐 Acessar Site Oficial
+                        </a>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section class="card">
-            <h2>Adicionar Arquivos (versão futura)</h2>
-            <p>Você poderá fazer upload via painel admin (em construção).</p>
+        <section class="card fade-in">
+            <h2>🔧 Em Desenvolvimento</h2>
+            <p class="section-description">Novas ferramentas e projetos em andamento</p>
+            
+            <div class="downloads-grid">
+                <div class="download-item coming-soon">
+                    <div class="download-icon">⏳</div>
+                    <div class="download-info">
+                        <h3>Scripts de Automação</h3>
+                        <p>Coleção de scripts Python para automação de tarefas</p>
+                        <span class="coming-soon-badge">Em Breve</span>
+                    </div>
+                </div>
+
+                <div class="download-item coming-soon">
+                    <div class="download-icon">⏳</div>
+                    <div class="download-info">
+                        <h3>Presets e Configurações</h3>
+                        <p>Configurações otimizadas para softwares e ferramentas</p>
+                        <span class="coming-soon-badge">Em Breve</span>
+                    </div>
+                </div>
+
+                <div class="download-item coming-soon">
+                    <div class="download-icon">⏳</div>
+                    <div class="download-info">
+                        <h3>Ferramentas de Estudo</h3>
+                        <p>Sistemas organizacionais para maximizar a produtividade</p>
+                        <span class="coming-soon-badge">Em Breve</span>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
@@ -43,5 +100,6 @@
         © 2025 JIRAYA • Todos os direitos reservados
     </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
